@@ -67,6 +67,23 @@ git config --global merge.tool vimdiff
 - Select `Sign in & Turn on` with GitHub Account.
 - Settings, Extensions, Fonts and so on are automatically synced.
 
+### iCloud Drive
+
+#### Desktop & Documents Folders
+
+Off unless turned on, so check it on a new Mac.
+
+- Open System Settings > (your name) > iCloud > Drive.
+- Turn on `Desktop & Documents Folders`.
+
+`~/Desktop` and `~/Documents` then sync to iCloud, with the same paths in Terminal. Everything else in the home directory (`~`) stays local, so keep Git repositories outside these two folders, e.g. in `~/Projects`.
+
+iCloud Drive itself is at:
+
+```sh
+cd ~/Library/Mobile\ Documents/com~apple~CloudDocs
+```
+
 ### Internet Accounts
 
 Activate all internet accounts manually.
