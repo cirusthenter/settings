@@ -27,6 +27,10 @@ https://www.google.co.jp/ime/
 
 https://slack.com/intl/en-us/downloads/mac
 
+### Claude
+
+https://claude.ai
+
 ## iTerm2
 
 ### Homebrew
