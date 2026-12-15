@@ -48,6 +48,22 @@ git config --global core.editor vim
 git config --global merge.tool vimdiff
 ```
 
+#### SSH Key
+
+Create a key. Press Enter for the default location, then set a passphrase.
+
+```sh
+ssh-keygen -t ecdsa -b 384
+```
+
+Copy the public key.
+
+```sh
+pbcopy < ~/.ssh/id_ecdsa.pub
+```
+
+Open https://github.com/settings/ssh/new, paste it with the key type `Authentication Key`, and save.
+
 ## Other Settings
 
 ### Google Japanese Input
