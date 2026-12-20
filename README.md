@@ -1,9 +1,10 @@
 # General Setting for Mac
 
-- Ver. 1.0 Sep 7, 2020
-- Ver. 1.1 Aug 10, 2021
-- Ver. 1.2 Jul 25, 2022
-- Ver. 1.3 Dec 15, 2026
+- Ver. 1.0: Sep 7, 2020
+- Ver. 1.1: Aug 10, 2021
+- Ver. 1.2: Jul 25, 2022
+- Ver. 1.3: Dec 15, 2026
+  - Ver. 1.3.1: Dec 20, 2026
 
 ## Install
 
