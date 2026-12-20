@@ -70,6 +70,8 @@ Open https://github.com/settings/ssh/new, paste it with the key type `Authentica
 
 <img width="637" alt="image" src="https://user-images.githubusercontent.com/47409332/180756676-d1b3fa7d-9dd1-47e2-a4ba-7207b5f28157.png">
 
+<img width="637" height="715" alt="image" src="https://github.com/user-attachments/assets/ffb1902b-16fb-4067-95e8-03615e752f11" />
+
 ### Visual Studio Code
 
 #### Launching fron the Command Line
